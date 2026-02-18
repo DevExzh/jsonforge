@@ -1,0 +1,22 @@
+[package]
+name = "jsonforge"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[features]
+embedded = ["dep:phf_generator", "dep:phf_shared"]
+
+[dependencies]
+phf_generator = { version = "0.13.1", optional = true }
+phf_shared = { version = "0.13.1", optional = true }
+proc-macro2 = "1"
+quote = "1"
+serde_json = "1"
+syn = { version = "2", features = ["full"] }
+
+[dev-dependencies]
+phf = "0.13.1"
+serde_json = "1"

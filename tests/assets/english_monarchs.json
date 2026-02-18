@@ -1,0 +1,408 @@
+[
+    {
+        "Name": "Edward the Elder",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "899-925",
+        "ID": 1
+    },
+    {
+        "Name": "Athelstan",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "925-940",
+        "ID": 2
+    },
+    {
+        "Name": "Edmund",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "940-946",
+        "ID": 3
+    },
+    {
+        "Name": "Edred",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "946-955",
+        "ID": 4
+    },
+    {
+        "Name": "Edwy",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "955-959",
+        "ID": 5
+    },
+    {
+        "Name": "Edgar",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "959-975",
+        "ID": 6
+    },
+    {
+        "Name": "Edward the Martyr",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "975-978",
+        "ID": 7
+    },
+    {
+        "Name": "Ethelred II the Unready",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "978-1016",
+        "ID": 8
+    },
+    {
+        "Name": "Edmund lronside",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "1016",
+        "ID": 9
+    },
+    {
+        "Name": "Cnut",
+        "Country": "United Kingdom",
+        "House": "House of Denmark",
+        "Reign": "1016-1035",
+        "ID": 10
+    },
+    {
+        "Name": "Harold I Harefoot",
+        "Country": "United Kingdom",
+        "House": "House of Denmark",
+        "Reign": "1035-1040",
+        "ID": 11
+    },
+    {
+        "Name": "Harthacanut",
+        "Country": "United Kingdom",
+        "House": "House of Denmark",
+        "Reign": "1040-1042",
+        "ID": 12
+    },
+    {
+        "Name": "Edward the Confessor",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "1042-1066",
+        "ID": 13
+    },
+    {
+        "Name": "Harold II",
+        "Country": "United Kingdom",
+        "House": "House of Wessex",
+        "Reign": "1066",
+        "ID": 14
+    },
+    {
+        "Name": "William I",
+        "Country": "United Kingdom",
+        "House": "House of Normandy",
+        "Reign": "1066-1087",
+        "ID": 15
+    },
+    {
+        "Name": "William II",
+        "Country": "United Kingdom",
+        "House": "House of Normandy",
+        "Reign": "1087-1100",
+        "ID": 16
+    },
+    {
+        "Name": "Henry I",
+        "Country": "United Kingdom",
+        "House": "House of Normandy",
+        "Reign": "1100-1135",
+        "ID": 17
+    },
+    {
+        "Name": "Stephen",
+        "Country": "United Kingdom",
+        "House": "House of Blois",
+        "Reign": "1135-1154",
+        "ID": 18
+    },
+    {
+        "Name": "Henry II",
+        "Country": "United Kingdom",
+        "House": "House of Angevin",
+        "Reign": "1154-1189",
+        "ID": 19
+    },
+    {
+        "Name": "Richard I",
+        "Country": "United Kingdom",
+        "House": "House of Angevin",
+        "Reign": "1189-1199",
+        "ID": 20
+    },
+    {
+        "Name": "John",
+        "Country": "United Kingdom",
+        "House": "House of Angevin",
+        "Reign": "1199-1216",
+        "ID": 21
+    },
+    {
+        "Name": "Henry III",
+        "Country": "United Kingdom",
+        "House": "House of Plantagenet",
+        "Reign": "1216-1272",
+        "ID": 22
+    },
+    {
+        "Name": "Edward I",
+        "Country": "United Kingdom",
+        "House": "House of Plantagenet",
+        "Reign": "1272-1307",
+        "ID": 23
+    },
+    {
+        "Name": "Edward II",
+        "Country": "United Kingdom",
+        "House": "House of Plantagenet",
+        "Reign": "1307-1327",
+        "ID": 24
+    },
+    {
+        "Name": "Edward III",
+        "Country": "United Kingdom",
+        "House": "House of Plantagenet",
+        "Reign": "1327-1377",
+        "ID": 25
+    },
+    {
+        "Name": "Richard II",
+        "Country": "United Kingdom",
+        "House": "House of Plantagenet",
+        "Reign": "1377-1399",
+        "ID": 26
+    },
+    {
+        "Name": "Henry IV",
+        "Country": "United Kingdom",
+        "House": "House of Lancaster",
+        "Reign": "1399-1413",
+        "ID": 27
+    },
+    {
+        "Name": "Henry V",
+        "Country": "United Kingdom",
+        "House": "House of Lancaster",
+        "Reign": "1413-1422",
+        "ID": 28
+    },
+    {
+        "Name": "Henry VI",
+        "Country": "United Kingdom",
+        "House": "House of Lancaster",
+        "Reign": "1422-1461",
+        "ID": 29
+    },
+    {
+        "Name": "Edward IV",
+        "Country": "United Kingdom",
+        "House": "House of York",
+        "Reign": "1461-1483",
+        "ID": 30
+    },
+    {
+        "Name": "Edward V",
+        "Country": "United Kingdom",
+        "House": "House of York",
+        "Reign": "1483",
+        "ID": 31
+    },
+    {
+        "Name": "Richard III",
+        "Country": "United Kingdom",
+        "House": "House of York",
+        "Reign": "1483-1485",
+        "ID": 32
+    },
+    {
+        "Name": "Henry VII",
+        "Country": "United Kingdom",
+        "House": "House of Tudor",
+        "Reign": "1485-1509",
+        "ID": 33
+    },
+    {
+        "Name": "Henry VIII",
+        "Country": "United Kingdom",
+        "House": "House of Tudor",
+        "Reign": "1509-1547",
+        "ID": 34
+    },
+    {
+        "Name": "Edward VI",
+        "Country": "United Kingdom",
+        "House": "House of Tudor",
+        "Reign": "1547-1553",
+        "ID": 35
+    },
+    {
+        "Name": "Mary I",
+        "Country": "United Kingdom",
+        "House": "House of Tudor",
+        "Reign": "1553-1558",
+        "ID": 36
+    },
+    {
+        "Name": "Elizabeth I",
+        "Country": "United Kingdom",
+        "House": "House of Tudor",
+        "Reign": "1558-1603",
+        "ID": 37
+    },
+    {
+        "Name": "James I",
+        "Country": "United Kingdom",
+        "House": "House of Stuart",
+        "Reign": "1603-1625",
+        "ID": 38
+    },
+    {
+        "Name": "Charles I",
+        "Country": "United Kingdom",
+        "House": "House of Stuart",
+        "Reign": "1625-1649",
+        "ID": 39
+    },
+    {
+        "Name": "Commonwealth",
+        "Country": "United Kingdom",
+        "House": "Commonwealth",
+        "Reign": "1649-1653",
+        "ID": 40
+    },
+    {
+        "Name": "Oliver Cromwell",
+        "Country": "United Kingdom",
+        "House": "Commonwealth",
+        "Reign": "1653-1658",
+        "ID": 41
+    },
+    {
+        "Name": "Richard Cromwell",
+        "Country": "United Kingdom",
+        "House": "Commonwealth",
+        "Reign": "1658-1659",
+        "ID": 42
+    },
+    {
+        "Name": "Charles II",
+        "Country": "United Kingdom",
+        "House": "House of Stuart",
+        "Reign": "1660-1685",
+        "ID": 43
+    },
+    {
+        "Name": "James II",
+        "Country": "United Kingdom",
+        "House": "House of Stuart",
+        "Reign": "1685-1688",
+        "ID": 44
+    },
+    {
+        "Name": "William III",
+        "Country": "United Kingdom",
+        "House": "House of Orange",
+        "Reign": "1689-1694",
+        "ID": 45
+    },
+    {
+        "Name": "Anne",
+        "Country": "United Kingdom",
+        "House": "House of Stuart",
+        "Reign": "1702-1714",
+        "ID": 46
+    },
+    {
+        "Name": "George I",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1714-1727",
+        "ID": 47
+    },
+    {
+        "Name": "George II",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1727-1760",
+        "ID": 48
+    },
+    {
+        "Name": "George III",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1760-1820",
+        "ID": 49
+    },
+    {
+        "Name": "George IV",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1820-1830",
+        "ID": 50
+    },
+    {
+        "Name": "William IV",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1830-1837",
+        "ID": 51
+    },
+    {
+        "Name": "Victoria",
+        "Country": "United Kingdom",
+        "House": "House of Hanover",
+        "Reign": "1837-1901",
+        "ID": 52
+    },
+    {
+        "Name": "Edward VII",
+        "Country": "United Kingdom",
+        "House": "House of Saxe-Coburg-Gotha",
+        "Reign": "1901-1910",
+        "ID": 53
+    },
+    {
+        "Name": "George V",
+        "Country": "United Kingdom",
+        "House": "House of Windsor",
+        "Reign": "1910-1936",
+        "ID": 54
+    },
+    {
+        "Name": "Edward VIII",
+        "Country": "United Kingdom",
+        "House": "House of Windsor",
+        "Reign": "1936",
+        "ID": 55
+    },
+    {
+        "Name": "George VI",
+        "Country": "United Kingdom",
+        "House": "House of Windsor",
+        "Reign": "1936-1952",
+        "ID": 56
+    },
+    {
+        "Name": "Elizabeth II",
+        "Country": "United Kingdom",
+        "House": "House of Windsor",
+        "Reign": "1952-2022",
+        "ID": 57
+    },
+    {
+        "Name": "King Charles III",
+        "Country": "United Kingdom",
+        "House": "House of Windsor",
+        "Reign": "2022-",
+        "ID": 58
+    }
+]
