@@ -45,13 +45,17 @@ fn named_fields(item: &ItemStruct, rename: Option<RenameRule>) -> ForgeResult<Ve
                 return Err(ForgeError::call_site(format!(
                     "field `{}` has a type that `json_forge` cannot map to a JSON value; \
                      supported types: `bool`, integer primitives, `f32`/`f64`, `String`, \
-                     `&'static str`, `Vec<T>`, `&'static [T]`, `Option<T>`",
+                     `&'static str`, `Vec<T>`, `&'static [T]`, `Option<T>`; \
+                     hint: enable the `serde` Cargo feature to accept types that implement \
+                     `serde::Deserialize`",
                     ident
                 )));
             }
+            let raw = ident.to_string();
+            let field_name = raw.strip_prefix("r#").unwrap_or(&raw);
             let json_key = match rename {
-                Some(rule) => rule.rust_name_to_json_key(&ident.to_string()),
-                None => ident.to_string(),
+                Some(rule) => rule.rust_name_to_json_key(field_name),
+                None => field_name.to_owned(),
             };
             Ok(FieldInfo {
                 ident,
@@ -134,6 +138,12 @@ fn value_to_tokens(val: &Value, ft: &FieldType) -> ForgeResult<TokenStream> {
                 .collect::<ForgeResult<_>>()?;
             Ok(quote! { vec![#(#items),*] })
         },
+        #[cfg(feature = "serde")]
+        (_, FieldType::Serde) => Err(ForgeError::call_site(format!(
+            "field of serde type `{}` cannot be embedded as a static literal; \
+             add `embedded = false` to this `#[json_forge_typed]` invocation to force runtime mode",
+            val
+        ))),
         _ => Err(ForgeError::call_site(format!(
             "cannot convert JSON `{val}` to the declared type"
         ))),

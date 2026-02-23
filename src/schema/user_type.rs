@@ -27,6 +27,11 @@ pub enum FieldType {
     Optional(Box<FieldType>),
     /// Any type the macro cannot introspect (no code generation possible).
     Opaque,
+    /// An opaque type trusted to implement `serde::Deserialize`.
+    /// Only produced when the `serde` Cargo feature is enabled.
+    /// Accepted for any JSON value; **not** embeddable as a static literal.
+    #[cfg(feature = "serde")]
+    Serde,
 }
 
 /// Classify a `syn::Type` into a [`FieldType`].
@@ -73,7 +78,12 @@ fn classify_path(tp: &TypePath) -> FieldType {
         "Option" => first_generic_type(&seg.arguments)
             .map(|t| FieldType::Optional(Box::new(classify(t))))
             .unwrap_or(FieldType::Opaque),
-        _ => FieldType::Opaque,
+        _ => {
+            #[cfg(feature = "serde")]
+            return FieldType::Serde;
+            #[cfg(not(feature = "serde"))]
+            return FieldType::Opaque;
+        },
     }
 }
 
@@ -102,6 +112,9 @@ pub fn validate(val: &serde_json::Value, ft: &FieldType, ctx: &str) -> ForgeResu
 
     match (val, ft) {
         (Value::Null, FieldType::Optional(_)) => Ok(()),
+        // When the `serde` feature is enabled, trust any JSON value for opaque serde types.
+        #[cfg(feature = "serde")]
+        (_, FieldType::Serde) => Ok(()),
         (Value::Null, _) => Err(ForgeError::call_site(format!(
             "{ctx}: JSON null requires `Option<T>`"
         ))),
