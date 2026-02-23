@@ -9,10 +9,7 @@ use jsonforge::json_forge_typed;
 /// A struct with a field typed as `serde_json::Value` (opaque to the macro).
 /// The `serde` feature allows the macro to accept such fields; the JSON const
 /// is still emitted so the JSON is verified to exist at the declared path.
-#[json_forge_typed(
-    path       = "tests/assets/english_monarchs.json",
-    rename_all = "PascalCase",
-)]
+#[json_forge_typed(path = "tests/assets/english_monarchs.json", rename_all = "PascalCase")]
 #[derive(Debug, Clone)]
 pub struct MonarchWithSerde {
     pub name: String,
@@ -22,10 +19,7 @@ pub struct MonarchWithSerde {
 }
 
 /// A struct where the serde field is wrapped in Option<T>.
-#[json_forge_typed(
-    path       = "tests/assets/english_monarchs.json",
-    rename_all = "PascalCase",
-)]
+#[json_forge_typed(path = "tests/assets/english_monarchs.json", rename_all = "PascalCase")]
 #[derive(Debug, Clone)]
 pub struct MonarchOptionalSerde {
     pub name: String,

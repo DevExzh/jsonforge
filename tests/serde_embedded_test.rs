@@ -9,9 +9,9 @@ use jsonforge::json_forge_typed;
 
 /// Serde field + embedded = false → JSON const emitted, no static array.
 #[json_forge_typed(
-    path       = "tests/assets/english_monarchs.json",
+    path = "tests/assets/english_monarchs.json",
     rename_all = "PascalCase",
-    embedded   = false,
+    embedded = false
 )]
 #[derive(Debug, Clone)]
 pub struct MonarchSerdeRuntime {
@@ -22,10 +22,7 @@ pub struct MonarchSerdeRuntime {
 }
 
 /// Optional serde field, runtime-only.
-#[json_forge_typed(
-    path       = "tests/assets/content_types.kb.min.json",
-    embedded   = false,
-)]
+#[json_forge_typed(path = "tests/assets/content_types.kb.min.json", embedded = false)]
 #[derive(Debug, Clone)]
 pub struct ContentTypeSerdeRuntime {
     pub mime_type: Option<String>,

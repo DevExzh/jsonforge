@@ -22,7 +22,6 @@ exclude = [
     ".gitignore",
 ]
 
-
 [lib]
 proc-macro = true
 

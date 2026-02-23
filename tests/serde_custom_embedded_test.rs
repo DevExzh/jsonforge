@@ -1,8 +1,8 @@
 #![cfg(all(feature = "serde", feature = "embedded"))]
 
 use jsonforge::json_forge_typed;
-use serde::de::{self, Deserializer, IgnoredAny, MapAccess, Visitor};
 use serde::Deserialize;
+use serde::de::{self, Deserializer, IgnoredAny, MapAccess, Visitor};
 use std::fmt;
 
 // ---------------------------------------------------------------------------
@@ -33,7 +33,9 @@ impl<'de> Deserialize<'de> for TwitterStatus {
                         "id_str" => id_str = Some(map.next_value()?),
                         "text" => text = Some(map.next_value()?),
                         "truncated" => truncated = Some(map.next_value()?),
-                        _ => { map.next_value::<IgnoredAny>()?; },
+                        _ => {
+                            map.next_value::<IgnoredAny>()?;
+                        },
                     }
                 }
                 Ok(TwitterStatus {
@@ -74,7 +76,9 @@ impl<'de> Deserialize<'de> for SearchMetadata {
                         "completed_in" => completed_in = Some(map.next_value()?),
                         "query" => query = Some(map.next_value()?),
                         "since_id" => since_id = Some(map.next_value()?),
-                        _ => { map.next_value::<IgnoredAny>()?; },
+                        _ => {
+                            map.next_value::<IgnoredAny>()?;
+                        },
                     }
                 }
                 Ok(SearchMetadata {
@@ -132,9 +136,9 @@ impl<'de> Deserialize<'de> for UnicodeString {
 }
 
 #[json_forge_typed(
-    path       = "tests/assets/string_unicode.json",
+    path = "tests/assets/string_unicode.json",
     rename_all = "PascalCase",
-    embedded   = false,
+    embedded = false
 )]
 #[derive(Debug)]
 pub struct UnicodeData {
@@ -175,12 +179,13 @@ impl<'de> Deserialize<'de> for GeoFeature {
                                 map.next_value()?;
                             name = props.get("name").cloned();
                         },
-                        _ => { map.next_value::<IgnoredAny>()?; },
+                        _ => {
+                            map.next_value::<IgnoredAny>()?;
+                        },
                     }
                 }
                 Ok(GeoFeature {
-                    feature_type: feature_type
-                        .ok_or_else(|| de::Error::missing_field("type"))?,
+                    feature_type: feature_type.ok_or_else(|| de::Error::missing_field("type"))?,
                     name: name.ok_or_else(|| de::Error::missing_field("properties.name"))?,
                 })
             }
